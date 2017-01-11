@@ -1,40 +1,44 @@
 Welcome to the CBB.HelpDesk wiki!
 
-Ticket			
-------
-TicketId
-Category
-CreateDate
-CreateUser
-UpdateDate
-UpdateUser
-Title
-Description
-Priority
-CurrentUser
-RereferenceTicket
-Location
-Status
 
-
-User
-----
-UserId
-FirstName
-LastName
-IsActive
-
-Category
 --------
-CategoryId
-Name
-IsActive
+|Ticket |
+--------
+| TicketId |
+| Category |
+| CreateDate |
+| CreateUser |
+| UpdateDate |
+| UpdateUser |
+| Title |
+| Description |
+| Priority |
+| CurrentUser |
+| RereferenceTicket |
+| Location |
+| Status |
 
+----
+| User |
+----
+| UserId |
+| FirstName |
+| LastName |
+| IsActive |
 
-Comment
+--------
+| Category | 
+--------
+| CategoryId | 
+| Name | 
+| IsActive | 
+
 -------
-CommentId
-Ticket
-Note
-CreateDate
-CreateUser
+| Comment |
+-------
+| CommentId |
+| Ticket |
+| Note |
+| CreateDate |
+| CreateUser |
+
