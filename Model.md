@@ -1,4 +1,4 @@
-Welcome to the CBB.HelpDesk wiki!
+Model aplikacji do obsługi Help Desk.
 
 
 --------
