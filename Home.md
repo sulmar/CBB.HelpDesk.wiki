@@ -35,3 +35,12 @@ Odpowiednik Linq
 ```
 
 
+# LinqPad
+https://www.linqpad.net/
+
+# Maszyna stanów
+## Biblioteka Stateless
+https://github.com/dotnet-state-machine/stateless
+
+## Wizualizacja grafu w formacie digraph
+http://www.webgraphviz.com/
