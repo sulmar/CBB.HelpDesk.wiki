@@ -7,18 +7,24 @@ Welcome to the CBB.HelpDesk wiki!
 
 # CTE (Common Table Expression)
 
-`select * from (select * from Users `
-	`where LastName = 'Sulecki)`
-`where FirstName like 'M%'`
+Standardowe zapytanie SQL z podzapytaniem:
 
+``` sql
+select * from (select * from Users 
+	where LastName = 'Sulecki)
+where FirstName like 'M%';
+```
 
-`with foundusers as`
-`select * from Users `
-	`where LastName = 'Sulecki`
+To samo zapytanie z użyciem CTE
+``` sql
+with foundusers as
+select * from Users 
+	where LastName = 'Sulecki
 
+select * from foundusers
+where FirstName like 'M%'
+```
 
-`select * from foundusers`
-`where FirstName like 'M%'`
 
 
 
