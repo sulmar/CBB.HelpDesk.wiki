@@ -25,6 +25,13 @@ select * from foundusers
 where FirstName like 'M%'
 ```
 
+Odpowiednik Linq
+``` csharp
+   var foundUsers = users
+                .Where(user => user.LastName == "Sulecki");
 
+     foundUsers = foundUsers
+                    .Where(user => user.Imie.StartsWith("M"));
+```
 
 
