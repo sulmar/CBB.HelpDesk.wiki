@@ -18,8 +18,8 @@ where FirstName like 'M%';
 To samo zapytanie z użyciem CTE
 ``` sql
 with foundusers as
-select * from Users 
-	where LastName = 'Sulecki
+(select * from Users 
+	where LastName = 'Sulecki)
 
 select * from foundusers
 where FirstName like 'M%'
