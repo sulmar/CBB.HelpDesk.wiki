@@ -1,11 +1,21 @@
 Welcome to the CBB.HelpDesk wiki!
 
 # Przydatne adresy
-## Zbiór ustalonych tłumaczeń .NETowych
-- https://github.com/adamsitnik/english-polish-dotnet-dictionary
+ - Zbiór ustalonych tłumaczeń .NETowych
+https://github.com/adamsitnik/english-polish-dotnet-dictionary
 
-## Przeglądarka do logów
-- https://sourceforge.net/projects/gamutlogviewer/
+ - Przewodnik po Entity Framework
+https://github.com/sulmar/ef-tutorial
+
+
+# Przydatne narzędzia
+ - Przeglądarka do logów
+https://sourceforge.net/projects/gamutlogviewer/
+
+ - Sql Profiler Express
+https://sourceforge.net/projects/gamutlogviewer/
+
+
 
 # CTE (Common Table Expression)
 
