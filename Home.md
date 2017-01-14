@@ -53,12 +53,16 @@ Odpowiednik Linq
 
 
 
-# Maszyna stanów
-## Biblioteka Stateless
+# Przydatne biblioteki
+## Stateless - maszyna stanów
+
 https://github.com/dotnet-state-machine/stateless
 
-## Wizualizacja grafu w formacie digraph
+Wizualizacja grafu w formacie digraph
 http://www.webgraphviz.com/
+
+## NLog
+https://github.com/nlog/nlog
 
 # Migracje
 ## Włączenie migracji
