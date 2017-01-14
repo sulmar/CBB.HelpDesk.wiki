@@ -47,6 +47,13 @@ https://github.com/dotnet-state-machine/stateless
 ## Wizualizacja grafu w formacie digraph
 http://www.webgraphviz.com/
 
-
-# Włączenie migracji
+# Migracje
+## Włączenie migracji
 `Enable-Migrations`
+
+## Dodanie migracji
+`add-migration AddAgeToUser`
+
+## Aktualizacja bazy danych
+`update-database`
+
