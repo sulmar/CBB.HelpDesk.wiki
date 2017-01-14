@@ -9,6 +9,10 @@ https://github.com/sulmar/ef-tutorial
 
 
 # Przydatne narzędzia
+
+ - LinqPad
+https://www.linqpad.net/
+
  - Przeglądarka do logów
 https://sourceforge.net/projects/gamutlogviewer/
 
@@ -47,8 +51,7 @@ Odpowiednik Linq
 ```
 
 
-# LinqPad
-https://www.linqpad.net/
+
 
 # Maszyna stanów
 ## Biblioteka Stateless
