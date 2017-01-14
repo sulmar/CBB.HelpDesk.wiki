@@ -57,3 +57,5 @@ http://www.webgraphviz.com/
 ## Aktualizacja bazy danych
 `update-database`
 
+## Wygenerowanie skryptu
+`update-database -script`
