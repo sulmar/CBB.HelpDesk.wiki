@@ -4,6 +4,8 @@ Welcome to the CBB.HelpDesk wiki!
 ## Zbiór ustalonych tłumaczeń .NETowych
 - https://github.com/adamsitnik/english-polish-dotnet-dictionary
 
+## Przeglądarka do logów
+- https://sourceforge.net/projects/gamutlogviewer/
 
 # CTE (Common Table Expression)
 
