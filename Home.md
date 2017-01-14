@@ -59,3 +59,4 @@ http://www.webgraphviz.com/
 
 ## Wygenerowanie skryptu
 `update-database -script`
+[Dodanie pliku do zasobów](https://www.screencast.com/t/13hLnljG4cmW)
