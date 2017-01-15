@@ -7,6 +7,8 @@ https://github.com/adamsitnik/english-polish-dotnet-dictionary
  - Przewodnik po Entity Framework
 https://github.com/sulmar/ef-tutorial
 
+- Pastebin
+http://pastebin.com/
 
 # Przydatne narzędzia
 
