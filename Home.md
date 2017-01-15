@@ -79,3 +79,9 @@ https://github.com/nlog/nlog
 ## Wygenerowanie skryptu
 `update-database -script`
 [Dodanie pliku do zasobów](https://www.screencast.com/t/13hLnljG4cmW)
+
+
+## Wdrożenie (deployment)
+
+Web Deploy
+https://www.iis.net/learn/install/installing-publishing-technologies/installing-and-configuring-web-deploy-on-iis-80-or-later
