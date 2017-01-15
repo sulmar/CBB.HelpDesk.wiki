@@ -85,3 +85,6 @@ https://github.com/nlog/nlog
 
 Web Deploy
 https://www.iis.net/learn/install/installing-publishing-technologies/installing-and-configuring-web-deploy-on-iis-80-or-later
+
+## Decompiler
+https://www.jetbrains.com/decompiler/
