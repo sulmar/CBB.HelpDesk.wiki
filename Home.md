@@ -66,6 +66,11 @@ http://www.webgraphviz.com/
 ## NLog
 https://github.com/nlog/nlog
 
+## Web Api Client
+```
+Microsoft.AspNet.WebApi.Client
+```
+
 # Migracje
 ## Włączenie migracji
 `Enable-Migrations`
